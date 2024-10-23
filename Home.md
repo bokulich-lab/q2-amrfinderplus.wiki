@@ -45,7 +45,7 @@ First you have to install q2-metadata into your environment.
 ```shell
 mamba install \
   -c conda-forge -c bioconda -c qiime2 -c defaults \
-  -c https://packages.qiime2.org/qiime2/2024.5/metagenome/released/ \
+  -c https://packages.qiime2.org/qiime2/2024.10/metagenome/released/ \
   q2-metadata
 ```
 Run visualizer:
